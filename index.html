@@ -489,7 +489,9 @@
     overflow: hidden;
     border: 1px solid rgba(138, 105, 48, 0.35);
     background: #fffdf8;
+    cursor: pointer;
   }
+  .date-stage.revealed { cursor: default; }
   .date-face {
     min-height: 230px;
     display: flex;
@@ -544,12 +546,15 @@
     border-radius: 50%;
     display: grid;
     place-items: center;
+    overflow: hidden;
     border: 2px solid var(--gold-bright);
     background: radial-gradient(circle at 34% 30%, #4d6d99, #0d2242 72%);
     color: var(--gold-bright);
     font-family: var(--script);
-    font-size: 26px;
+    font-size: 20px;
     line-height: 1;
+    letter-spacing: -0.04em;
+    padding: 0 16px 2px 8px;
     white-space: nowrap;
     box-shadow: 0 10px 18px rgba(0,0,0,.3);
     cursor: pointer;
@@ -1179,10 +1184,14 @@
   const tap = document.getElementById("tapReveal");
   const sealBtn = document.getElementById("tapSeal");
 
+  let revealFrame = 0;
+  let revealing = false;
+
   function reveal(value) {
     const v = Math.max(0, Math.min(100, Number(value)));
     stage.style.setProperty("--p", String(v));
     slider.style.setProperty("--p", v + "%");
+    slider.value = String(v);
     const done = v >= 98;
     stage.classList.toggle("revealed", done);
     hint.textContent = done ? "Sunday, 27 December 2026" : "Slide to reveal the date";
@@ -1190,13 +1199,33 @@
     sealBtn.tabIndex = done ? -1 : 0;
   }
 
-  slider.addEventListener("input", () => reveal(slider.value));
-  function fullReveal() {
-    slider.value = "100";
-    reveal(100);
+  function slowReveal() {
+    if (revealing || stage.classList.contains("revealed")) return;
+    revealing = true;
+    const start = Number(slider.value) || 0;
+    const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 2200;
+    const began = performance.now();
+    const step = (now) => {
+      const t = duration === 0 ? 1 : Math.min(1, (now - began) / duration);
+      const eased = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      reveal(start + (100 - start) * eased);
+      if (t < 1) revealFrame = requestAnimationFrame(step);
+      else revealing = false;
+    };
+    revealFrame = requestAnimationFrame(step);
   }
-  tap.addEventListener("click", fullReveal);
-  sealBtn.addEventListener("click", fullReveal);
+
+  slider.addEventListener("input", () => {
+    cancelAnimationFrame(revealFrame);
+    revealing = false;
+    reveal(slider.value);
+  });
+  tap.addEventListener("click", slowReveal);
+  sealBtn.addEventListener("click", (event) => {
+    event.stopPropagation();
+    slowReveal();
+  });
+  stage.addEventListener("click", slowReveal);
 
   const nodes = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
