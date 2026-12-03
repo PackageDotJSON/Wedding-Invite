@@ -218,7 +218,7 @@
   }
   .gate-door .ring {
     position: absolute;
-    top: 54%;
+    top: calc(50% + 220px);
     width: 30px;
     height: 30px;
     margin-top: -15px;
@@ -361,7 +361,7 @@
     z-index: 1;
     pointer-events: none;
   }
-  .floor-fountain img, .floor-palace img {
+  .floor-palace img {
     width: 100%;
     height: 100%;
     display: block;
@@ -369,10 +369,12 @@
     object-position: center bottom;
   }
   .floor-peacock {
+    left: 50%;
+    right: auto;
+    width: 64%;
     height: auto;
     aspect-ratio: 1280 / 526;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 90px);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 90px);
+    transform: translateX(-50%);
   }
   .floor-peacock img {
     position: absolute;
@@ -383,17 +385,28 @@
     object-fit: fill;
   }
   .floor-fountain {
-    height: min(380px, 44vh);
-    -webkit-mask-image: linear-gradient(to top, #000 0 70%, transparent 100%);
-    mask-image: linear-gradient(to top, #000 0 70%, transparent 100%);
+    left: 50%;
+    right: auto;
+    width: min(920px, 86%);
+    height: auto;
+    aspect-ratio: 1280 / 472;
+    transform: translateX(-50%);
+  }
+  .floor-fountain img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
   }
   .floor-palace {
     height: min(340px, 40vh);
     -webkit-mask-image: linear-gradient(to top, #000 0 72%, transparent 100%);
     mask-image: linear-gradient(to top, #000 0 72%, transparent 100%);
   }
-  #hosts { padding-bottom: calc(100vw * 526 / 1280 + 8px); }
-  #countdown { padding-bottom: 230px; }
+  #hosts { padding-bottom: calc(64vw * 526 / 1280 + 16px); }
+  #countdown { padding-bottom: calc(min(920px, 86vw) * 472 / 1280 + 28px); }
   #venue { padding-bottom: 360px; }
   #hosts .corners .bl, #hosts .corners .br,
   #countdown .corners .bl, #countdown .corners .br,
@@ -948,10 +961,11 @@
     .clock { gap: 6px; }
     .daynum { font-size: 80px; }
     .gate-seal { width: 104px; height: 104px; font-size: 34px; }
-    .floor-fountain { height: 150px; }
+    .gate-door .ring { top: calc(50% + 168px); }
+    .floor-fountain { width: 94%; }
     .floor-palace { height: 130px; }
-    #hosts { padding-bottom: calc(100vw * 526 / 1280 + 8px); }
-    #countdown { padding-bottom: 150px; }
+    #hosts { padding-bottom: calc(64vw * 526 / 1280 + 12px); }
+    #countdown { padding-bottom: calc(94vw * 472 / 1280 + 16px); }
     #venue { padding-bottom: 170px; }
     .timeline .event.left .card { margin-right: 16px; padding: 10px 8px; }
     .timeline .event.right .card { margin-left: 16px; padding: 10px 8px; }
@@ -1135,7 +1149,7 @@
   </section>
 
   <section class="panel navy" id="hosts">
-    <div class="floor-peacock" aria-hidden="true"><img src="images/peacock-pair.jpg?v=3" alt=""></div>
+    <div class="floor-peacock" aria-hidden="true"><img src="images/peacock-pair.png?v=4" alt=""></div>
     <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
     <div class="inner reveal">
       <p class="kicker">Together with their families</p>
@@ -1206,7 +1220,7 @@
   </section>
 
   <section class="panel ivory" id="countdown">
-    <div class="floor-fountain" aria-hidden="true"><img src="images/fountain-garden.jpg" alt=""></div>
+    <div class="floor-fountain" aria-hidden="true"><img src="images/fountain-garden.png?v=2" alt=""></div>
     <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
     <div class="inner reveal">
       <p class="kicker">Counting the days</p>
