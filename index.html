@@ -371,9 +371,9 @@
   .floor-peacock {
     left: 50%;
     right: auto;
-    width: 64%;
+    width: 92%;
     height: auto;
-    aspect-ratio: 1280 / 526;
+    aspect-ratio: 1280 / 418;
     transform: translateX(-50%);
   }
   .floor-peacock img {
@@ -405,7 +405,7 @@
     -webkit-mask-image: linear-gradient(to top, #000 0 72%, transparent 100%);
     mask-image: linear-gradient(to top, #000 0 72%, transparent 100%);
   }
-  #hosts { padding-bottom: calc(64vw * 526 / 1280 + 16px); }
+  #hosts { padding-bottom: calc(92vw * 418 / 1280 + 12px); }
   #countdown { padding-bottom: calc(min(920px, 86vw) * 472 / 1280 + 28px); }
   #venue { padding-bottom: 360px; }
   #hosts .corners .bl, #hosts .corners .br,
@@ -586,11 +586,42 @@
     font-size: 0.7em;
   }
   .hosts-close {
-    margin: 18px auto 0;
+    margin: 14px auto 0;
     max-width: 26em;
     color: rgba(244, 239, 228, 0.86);
     font-size: 16px;
   }
+  .hosts-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 16px;
+    margin: 0 auto 12px;
+    color: var(--gold-bright);
+  }
+  .hosts-top .sprig { width: 46px; height: 40px; display: block; }
+  .hosts-top .sprig.flip { transform: scaleX(-1); }
+  .hosts-crown {
+    width: 78px;
+    height: 62px;
+    margin: 0;
+    color: var(--gold-bright);
+  }
+  .hosts-crown svg { width: 100%; height: 100%; display: block; }
+  .hosts-garland {
+    width: min(220px, 56%);
+    height: 28px;
+    margin: 12px auto 0;
+    color: var(--gold-bright);
+  }
+  .hosts-garland svg { width: 100%; height: 100%; display: block; }
+  .hosts-rule {
+    width: min(300px, 72%);
+    height: 34px;
+    margin: 14px auto 0;
+    color: var(--gold-bright);
+  }
+  .hosts-rule svg { width: 100%; height: 100%; display: block; }
 
   /* ---------- Date ---------- */
   .date-stage {
@@ -964,7 +995,8 @@
     .gate-door .ring { top: calc(50% + 168px); }
     .floor-fountain { width: 94%; }
     .floor-palace { height: 130px; }
-    #hosts { padding-bottom: calc(64vw * 526 / 1280 + 12px); }
+    #hosts { padding-bottom: calc(96vw * 418 / 1280 + 10px); }
+    .floor-peacock { width: 96%; }
     #countdown { padding-bottom: calc(94vw * 472 / 1280 + 16px); }
     #venue { padding-bottom: 170px; }
     .timeline .event.left .card { margin-right: 16px; padding: 10px 8px; }
@@ -1149,13 +1181,54 @@
   </section>
 
   <section class="panel navy" id="hosts">
-    <div class="floor-peacock" aria-hidden="true"><img src="images/peacock-pair.png?v=4" alt=""></div>
+    <div class="floor-peacock" aria-hidden="true"><img src="images/hosts-court.png?v=2" alt=""></div>
     <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
     <div class="inner reveal">
+      <div class="hosts-top" aria-hidden="true">
+        <svg class="sprig" viewBox="0 0 46 40">
+          <path d="M6 34 C16 28 22 18 28 8" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M16 26 C10 20 12 12 20 16" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+          <path d="M22 16 C18 8 28 6 28 14" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="30" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="0.9"/>
+          <circle cx="30" cy="8" r="0.8" fill="currentColor"/>
+        </svg>
+        <div class="hosts-crown">
+        <svg viewBox="0 0 90 72">
+          <path d="M45 1.5 V12" fill="none" stroke="currentColor" stroke-width="1.1"/>
+          <circle cx="45" cy="1.6" r="1.5" fill="currentColor"/>
+          <path d="M45 12 C34 12 30 20 27 24 H63 C60 20 56 12 45 12 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.05"/>
+          <path d="M24 24 H66 L61 42 H29 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.05"/>
+          <path d="M32 24 V18 M45 24 V16 M58 24 V18" fill="none" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="32" cy="17" r="1.2" fill="currentColor"/>
+          <circle cx="45" cy="15" r="1.3" fill="currentColor"/>
+          <circle cx="58" cy="17" r="1.2" fill="currentColor"/>
+          <path d="M34 42 L39 58 H51 L56 42" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="45" cy="64" r="3.4" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="45" cy="64" r="1.4" fill="currentColor"/>
+        </svg>
+        </div>
+        <svg class="sprig flip" viewBox="0 0 46 40">
+          <path d="M6 34 C16 28 22 18 28 8" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M16 26 C10 20 12 12 20 16" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.8"/>
+          <path d="M22 16 C18 8 28 6 28 14" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.8"/>
+          <circle cx="30" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="0.9"/>
+          <circle cx="30" cy="8" r="0.8" fill="currentColor"/>
+        </svg>
+      </div>
       <p class="kicker">Together with their families</p>
       <p class="hosts-line">Request the pleasure of your company at the beginning of a life shared.</p>
       <p class="couple-inline">Hassan <span>&amp;</span> Mahnoor</p>
+      <div class="hosts-rule" aria-hidden="true"><svg viewBox="0 0 360 52"><use href="#crest"/></svg></div>
       <p class="hosts-close">Join us for an evening of gratitude, gathering, and celebration.</p>
+      <div class="hosts-garland" aria-hidden="true">
+        <svg viewBox="0 0 220 28">
+          <path d="M8 8 C50 26 170 26 212 8" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="46" cy="16" r="2.4" fill="none" stroke="currentColor" stroke-width="0.9"/>
+          <circle cx="110" cy="20" r="3" fill="none" stroke="currentColor" stroke-width="0.9"/>
+          <circle cx="174" cy="16" r="2.4" fill="none" stroke="currentColor" stroke-width="0.9"/>
+          <circle cx="110" cy="20" r="1" fill="currentColor"/>
+        </svg>
+      </div>
     </div>
   </section>
 
