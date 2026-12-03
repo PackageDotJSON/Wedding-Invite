@@ -330,10 +330,19 @@
     font-family: var(--script);
     font-size: 42px;
     line-height: 1;
+    letter-spacing: -0.06em;
+    white-space: nowrap;
+    container-type: inline-size;
     animation: fadein 1.2s ease 0.8s both;
     transition: transform 0.6s cubic-bezier(.5, -0.3, .5, 1.4), opacity 0.6s ease;
   }
-  .gate-seal span { padding: 0 6px 4px 0; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4); }
+  .gate-seal span {
+    font-size: 22cqi;
+    padding: 0 0.16em 0.08em 0;
+    letter-spacing: -0.06em;
+    line-height: 0.85;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+  }
   .gate-seal::before, .gate-seal::after {
     content: "";
     position: absolute;
@@ -1003,7 +1012,7 @@
   @media (max-width: 560px) {
     .clock { gap: 6px; }
     .daynum { font-size: 80px; }
-    .gate-seal { width: 104px; height: 104px; font-size: 34px; }
+    .gate-seal { width: 104px; height: 104px; }
     .gate-door .ring { top: calc(50% + 168px); }
     .floor-fountain { width: 94%; }
     .floor-palace { height: 130px; }
