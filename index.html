@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hassan &amp; Mahnoor | Shalima</title>
+<meta name="description" content="You are invited to the Shalima of Hassan and Mahnoor on Sunday, 27 December 2026 at Paradise Complex, Islamabad Expressway.">
+<meta name="theme-color" content="#0c1830">
+<meta property="og:title" content="Hassan &amp; Mahnoor | Shalima">
+<meta property="og:description" content="Sunday, 27 December 2026 · Paradise Complex, Islamabad Expressway">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Great+Vibes&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c1830'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-size='22' fill='%23e4c98a' font-family='Georgia'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --navy: #0c1830;
+    --navy-deep: #08101f;
+    --navy-mid: #16325c;
+    --navy-lift: #1d4374;
+    --ivory: #f6f1e7;
+    --ivory-2: #efe6d4;
+    --ink: #142033;
+    --muted: #5c6878;
+    --gold: #c6a15b;
+    --gold-bright: #e4c98a;
+    --cream: #f4efe4;
+    --line: rgba(228, 201, 138, 0.45);
+    --serif: "Bodoni Moda", "Palatino Linotype", Palatino, serif;
+    --sans: "Outfit", "Segoe UI", sans-serif;
+    --script: "Great Vibes", cursive;
+    --arabic: "Amiri", "Noto Naskh Arabic", serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--navy-deep);
+    color: var(--cream);
+    font-family: var(--sans);
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  body.locked { overflow: hidden; }
+  button, input, a { font-family: inherit; }
+  ::selection { background: #1d4374; color: var(--gold-bright); }
+
+  .kicker {
+    margin: 0 0 14px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .panel.ivory .kicker { color: #8a6930; }
+
+  .panel {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 72px 24px;
+    overflow: hidden;
+  }
+  #hero { padding: 28px 24px 52px; }
+  .panel.navy {
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(228, 201, 138, 0.08), transparent 46%),
+      linear-gradient(180deg, #0e1c36 0%, #0a1428 100%);
+    color: var(--cream);
+  }
+  .panel.ivory {
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.12), transparent 42%),
+      linear-gradient(180deg, #fbf7f0 0%, #f3ecdf 100%);
+    color: var(--ink);
+  }
+  .inner {
+    width: min(640px, 100%);
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .corners {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .corners svg {
+    position: absolute;
+    width: min(168px, 24vw);
+    height: min(168px, 24vw);
+    color: var(--gold-bright);
+    opacity: 0.92;
+  }
+  .panel.ivory .corners svg { color: #8a6930; opacity: 0.8; }
+  .corners .tl { top: 10px; left: 10px; }
+  .corners .tr { top: 10px; right: 10px; transform: scaleX(-1); }
+  .corners .bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+  .corners .br { bottom: 10px; right: 10px; transform: scale(-1); }
+  #hero .corners svg { width: min(148px, 22vw); height: min(148px, 22vw); }
+  #hero .corners .tl { top: 24px; left: 24px; }
+  #hero .corners .tr { top: 24px; right: 24px; }
+  #hero .corners .bl { bottom: 24px; left: 24px; }
+  #hero .corners .br { bottom: 24px; right: 24px; }
+  #gate .corners svg { width: min(132px, 22vw); height: min(132px, 22vw); opacity: 0.8; }
+  #hero .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    animation: rise 0.9s ease forwards;
+  }
+  .js .panel:not(#hero) .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  .js .panel:not(#hero) .reveal.in {
+    animation: rise 0.9s ease forwards;
+  }
+
+  @keyframes rise {
+    to { opacity: 1; transform: none; }
+  }
+
+  /* ---------- Gate ---------- */
+  .gate {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px 48px;
+    background:
+      radial-gradient(ellipse at 50% 38%, rgba(228, 201, 138, 0.16), transparent 34%),
+      repeating-linear-gradient(45deg, rgba(228, 201, 138, 0.012) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(-45deg, rgba(228, 201, 138, 0.012) 0 1px, transparent 1px 28px),
+      linear-gradient(180deg, #12243f, #070e1c);
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+  }
+  .bismillah {
+    font-family: var(--arabic);
+    font-size: clamp(30px, 7vw, 44px);
+    line-height: 1.7;
+    color: var(--gold-bright);
+    margin: 0 0 28px;
+    text-align: center;
+    transition: opacity 0.5s ease;
+  }
+  .env-scene {
+    width: max(220px, min(500px, 92vw, calc((100dvh - 260px) * 1.3333)));
+  }
+  .envelope {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 528 / 396;
+    perspective: 1400px;
+    cursor: pointer;
+    box-shadow: 0 26px 40px rgba(0, 0, 0, 0.38);
+    transition: transform 1.5s ease 1.2s;
+  }
+  .envelope svg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .env-back { z-index: 1; }
+  .env-pocket { z-index: 3; pointer-events: none; }
+  .letter {
+    position: absolute;
+    left: 7%;
+    right: 7%;
+    top: 9%;
+    bottom: 7%;
+    z-index: 2;
+    background: linear-gradient(180deg, #fffdf8, #f4efe6);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 8%;
+    gap: 4px;
+    box-shadow: 0 2px 10px rgba(40, 50, 70, 0.16);
+    transition: transform 1.2s cubic-bezier(.4, 0, .2, 1) 0.95s;
+  }
+  .letter .who {
+    font-family: var(--script);
+    font-weight: 400;
+    font-size: clamp(26px, 6.4vw, 42px);
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+  .letter .who span {
+    color: #8a6930;
+    padding: 0 2px;
+  }
+  .letter .what {
+    margin: 2px 0 0;
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    font-style: normal;
+    color: #6d5838;
+  }
+  .flap {
+    z-index: 4;
+    height: 60% !important;
+    transform-origin: 50% 0;
+    backface-visibility: hidden;
+    transition: transform 1s cubic-bezier(.5, 0, .2, 1) 0.2s;
+    pointer-events: none;
+  }
+  .envelope.is-open { transform: scale(1.16) translateY(6%); }
+  .envelope.is-open .flap { transform: rotateX(-180deg); }
+  .envelope.is-open .letter { transform: translateY(-46%); }
+  .seal {
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    z-index: 5;
+    width: 26%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(circle at 34% 30%, #4d6d99 0%, #1d406f 42%, #0d2242 78%);
+    border: 2px solid var(--gold-bright);
+    box-shadow:
+      0 12px 20px rgba(0,0,0,.38),
+      inset 0 1px 0 rgba(255,255,255,.28),
+      inset 0 -10px 16px rgba(0,0,0,.35);
+    color: var(--gold-bright);
+    transition: transform 0.7s ease, opacity 0.6s ease;
+  }
+  .seal span {
+    font-family: var(--script);
+    font-size: clamp(16px, 4.6vw, 26px);
+    line-height: 1;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+  .seal i {
+    position: absolute;
+    inset: 7px;
+    border-radius: 50%;
+    border: 1px solid rgba(228, 201, 138, 0.55);
+  }
+  .envelope.is-open .seal {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.55);
+  }
+  .gate.is-open .bismillah,
+  .gate.is-open .invite-cap,
+  .gate.is-open .open-btn {
+    opacity: 0;
+  }
+  .gate.is-open {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.9s ease 1.9s, visibility 0s linear 2.8s;
+  }
+  .invite-cap {
+    margin: 28px 0 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--cream);
+    transition: opacity 0.5s ease;
+  }
+  .open-btn {
+    margin-top: 22px;
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--gold-bright);
+    border-radius: 999px;
+    padding: 14px 32px;
+    letter-spacing: 0.28em;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, opacity 0.5s ease;
+  }
+  .open-btn:hover,
+  .open-btn:focus-visible {
+    background: var(--gold-bright);
+    color: var(--navy);
+    outline: none;
+  }
+  .music {
+    position: fixed;
+    z-index: 60;
+    top: 16px;
+    right: 16px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    background: rgba(8, 16, 31, 0.82);
+    color: var(--gold-bright);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+  }
+  .music-off {
+    position: absolute;
+    width: 26px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--gold-bright);
+    box-shadow: 0 0 0 1.5px rgba(8, 16, 31, 0.95);
+    transform: rotate(-45deg);
+    pointer-events: none;
+  }
+  .music.is-on .music-off { display: none; }
+  .music.is-on {
+    box-shadow: 0 0 0 5px rgba(228, 201, 138, 0.18);
+  }
+  .music:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+  /* ---------- Hero ---------- */
+  .frame {
+    position: absolute;
+    inset: 18px;
+    border: 1px solid var(--line);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero-kicker { letter-spacing: 0.42em; }
+  #hero .bismillah {
+    margin-bottom: 4px;
+    font-size: clamp(26px, 6vw, 36px);
+  }
+  .event-name {
+    margin: 0;
+    font-family: var(--script);
+    font-size: clamp(56px, 13vw, 92px);
+    line-height: 0.85;
+    color: var(--gold-bright);
+    font-weight: 400;
+  }
+  .of {
+    margin: 10px 0 6px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--cream);
+  }
+  .names {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(46px, 10vw, 78px);
+    line-height: 0.9;
+    letter-spacing: 0.02em;
+  }
+  .amp {
+    display: block;
+    font-family: var(--script);
+    font-size: 0.55em;
+    color: var(--gold-bright);
+    line-height: 1;
+    margin: 4px 0;
+  }
+  .hero-time {
+    margin: 18px 0 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--cream);
+  }
+  .hero-meta {
+    margin: 16px 0 0;
+    font-size: 14px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .hero-place {
+    margin: 8px 0 0;
+    color: rgba(244, 239, 228, 0.82);
+    letter-spacing: 0.04em;
+  }
+  .scroll-cue {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--gold-bright);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    z-index: 2;
+  }
+  .scroll-cue span { display: block; text-align: center; font-size: 18px; line-height: 1; }
+
+  /* ---------- Verse ---------- */
+  .arabic {
+    margin: 0;
+    font-family: var(--arabic);
+    font-size: clamp(26px, 5.6vw, 40px);
+    line-height: 2;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .cite {
+    margin: 16px 0 0;
+    letter-spacing: 0.32em;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #8a6930;
+  }
+  .translation {
+    margin: 18px auto 0;
+    max-width: 34em;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(18px, 3vw, 22px);
+    line-height: 1.55;
+    color: #2a3544;
+  }
+  .star-rule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    color: #8a6930;
+  }
+  .star-rule::before,
+  .star-rule::after {
+    content: "";
+    width: 72px;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.6;
+  }
+
+  /* ---------- Hosts ---------- */
+  .hosts-line {
+    margin: 0 auto;
+    max-width: 28em;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(22px, 4vw, 30px);
+    line-height: 1.45;
+    color: var(--cream);
+  }
+  .couple-inline {
+    margin: 22px 0 8px;
+    font-family: var(--serif);
+    font-size: clamp(36px, 7vw, 52px);
+    line-height: 1;
+  }
+  .couple-inline span {
+    font-family: var(--script);
+    color: var(--gold-bright);
+    font-size: 0.7em;
+  }
+  .hosts-close {
+    margin: 18px auto 0;
+    max-width: 26em;
+    color: rgba(244, 239, 228, 0.86);
+    font-size: 16px;
+  }
+
+  /* ---------- Date ---------- */
+  .date-stage {
+    --p: 0;
+    position: relative;
+    margin: 8px auto 0;
+    width: min(360px, 100%);
+    min-height: 230px;
+    overflow: hidden;
+    border: 1px solid rgba(138, 105, 48, 0.35);
+    background: #fffdf8;
+  }
+  .date-face {
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+  }
+  .weekday {
+    margin: 0;
+    letter-spacing: 0.36em;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #8a6930;
+  }
+  .daynum {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 96px;
+    line-height: 0.9;
+    color: #0b1730;
+    -webkit-text-stroke: 0.6px #0b1730;
+    paint-order: stroke fill;
+  }
+  .month {
+    margin: 4px 0 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #0b1730;
+    -webkit-text-stroke: 0.45px #0b1730;
+    paint-order: stroke fill;
+  }
+  .veil {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(228,201,138,.18), transparent 36%),
+      #10243f;
+    transform: translateX(calc(var(--p) * 1%));
+    display: grid;
+    place-items: center;
+    transition: transform 0.12s linear;
+  }
+  .date-stage.revealed .veil { transform: translateX(105%); }
+  .mini-seal {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--gold-bright);
+    background: radial-gradient(circle at 34% 30%, #4d6d99, #0d2242 72%);
+    color: var(--gold-bright);
+    font-family: var(--script);
+    font-size: 26px;
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 10px 18px rgba(0,0,0,.3);
+    cursor: pointer;
+  }
+  .slider-wrap { width: min(360px, 100%); margin: 22px auto 0; }
+  .slider {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 0;
+    background: linear-gradient(90deg, #8a6930 var(--p, 0%), rgba(138,105,48,.35) var(--p, 0%));
+    outline: none;
+    cursor: pointer;
+  }
+  .slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--navy);
+    border: 2px solid #8a6930;
+    cursor: pointer;
+  }
+  .slider::-moz-range-thumb {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--navy);
+    border: 2px solid #8a6930;
+    cursor: pointer;
+  }
+  .hint {
+    margin: 14px 0 0;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-size: 11px;
+    color: #8a6930;
+  }
+  .tap {
+    margin-top: 6px;
+    background: none;
+    border: 0;
+    color: var(--muted);
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .tap:focus-visible { outline: 2px solid #8a6930; }
+
+  /* ---------- Timeline ---------- */
+  .timeline {
+    position: relative;
+    width: min(560px, 100%);
+    margin: 32px auto 0;
+    padding: 6px 0;
+  }
+  .rail {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    margin-left: -1px;
+    background: rgba(228, 201, 138, 0.22);
+  }
+  .rail .fill {
+    display: block;
+    width: 100%;
+    height: 0;
+    background: linear-gradient(180deg, #f0d9a0, #c6a15b);
+    box-shadow: 0 0 12px rgba(228, 201, 138, 0.55);
+  }
+  .timeline .event {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    margin: 10px 0;
+    opacity: 0;
+  }
+  .timeline .event.left { transform: translateX(-28px); }
+  .timeline .event.right { transform: translateX(28px); }
+  .timeline .event.in {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.7s ease, transform 0.7s cubic-bezier(.2,.7,.2,1);
+  }
+  .timeline .card {
+    position: relative;
+    padding: 14px 12px;
+    background: rgba(255, 253, 248, 0.08);
+    border: 1px solid rgba(228, 201, 138, 0.4);
+  }
+  .timeline .event.left .card { grid-column: 1; margin-right: 26px; text-align: right; }
+  .timeline .event.right .card { grid-column: 2; margin-left: 26px; text-align: left; }
+  .timeline .card::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 26px;
+    height: 1px;
+    background: rgba(228, 201, 138, 0.7);
+  }
+  .timeline .event.left .card::after { left: 100%; }
+  .timeline .event.right .card::after { right: 100%; }
+  .node {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border-radius: 50%;
+    background: #0e1c36;
+    border: 1.5px solid var(--gold-bright);
+    z-index: 2;
+    transition: background 0.45s ease, box-shadow 0.45s ease;
+  }
+  .timeline .event.lit .node {
+    background: var(--gold-bright);
+    box-shadow: 0 0 0 6px rgba(228, 201, 138, 0.16), 0 0 18px rgba(228, 201, 138, 0.75);
+  }
+  .when {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(18px, 4vw, 26px);
+    letter-spacing: 0.06em;
+    color: var(--gold-bright);
+  }
+  .what-label {
+    margin: 2px 0 0;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 11px;
+    color: rgba(244, 239, 228, 0.72);
+  }
+  .detail {
+    margin: 6px 0 0;
+    color: var(--cream);
+    font-size: 14px;
+  }
+  .timeline .gap {
+    position: relative;
+    z-index: 2;
+    margin: 22px 0;
+    text-align: center;
+  }
+  .timeline .gap span {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background: #0e1c36;
+    border: 1px solid rgba(228, 201, 138, 0.45);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+
+  /* ---------- Countdown ---------- */
+  .clock {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 28px;
+  }
+  .clock div {
+    border: 1px solid rgba(138, 105, 48, 0.4);
+    background: rgba(255, 253, 248, 0.55);
+    padding: 16px 4px 12px;
+  }
+  .clock b {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(32px, 7vw, 48px);
+    line-height: 1;
+    color: var(--navy);
+  }
+  .clock span {
+    display: block;
+    margin-top: 8px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #8a6930;
+  }
+  .subhead {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(36px, 7vw, 56px);
+    line-height: 1.05;
+    color: inherit;
+  }
+  #countdown .subhead,
+  #date .subhead {
+    font-weight: 600;
+    color: #0b1730;
+    -webkit-text-stroke: 0.7px #0b1730;
+    paint-order: stroke fill;
+  }
+  #countdown .clock div {
+    background: #fffdf8;
+    border: 1.5px solid rgba(12, 24, 48, 0.38);
+    box-shadow: 0 10px 22px rgba(12, 24, 48, 0.08);
+  }
+  #countdown .clock b {
+    font-weight: 600;
+    font-size: clamp(42px, 9vw, 62px);
+    color: #0b1730;
+    -webkit-text-stroke: 0.55px #0b1730;
+    paint-order: stroke fill;
+  }
+  #countdown .clock span {
+    color: #6a5428;
+    font-weight: 500;
+  }
+
+  /* ---------- Venue ---------- */
+  .venue-name {
+    margin: 8px 0 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(36px, 7vw, 54px);
+    line-height: 1.05;
+  }
+  .venue-photo {
+    margin: 22px auto 0;
+    width: min(460px, 100%);
+    padding: 10px;
+    background: linear-gradient(160deg, #f7f2e8, #e4c98a);
+    box-shadow: 0 16px 32px rgba(12, 24, 48, 0.16);
+  }
+  .venue-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+  .address {
+    margin: 16px 0 0;
+    color: rgba(244, 239, 228, 0.86);
+  }
+  .btn {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    border: 1px solid var(--gold);
+    color: var(--gold-bright);
+    text-decoration: none;
+    letter-spacing: 0.22em;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .btn:hover, .btn:focus-visible {
+    background: var(--gold-bright);
+    color: var(--navy);
+    outline: none;
+  }
+  .thanks {
+    margin: 36px 0 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 20px;
+    color: var(--cream);
+  }
+  footer {
+    padding: 8px 16px 36px;
+    text-align: center;
+    letter-spacing: 0.32em;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+    background: #0a1428;
+  }
+
+  @media (max-width: 560px) {
+    .clock { gap: 6px; }
+    .daynum { font-size: 80px; }
+    .env-scene { width: min(420px, 92vw); }
+    .timeline .event.left .card { margin-right: 16px; padding: 10px 8px; }
+    .timeline .event.right .card { margin-left: 16px; padding: 10px 8px; }
+    .timeline .card::after { width: 16px; }
+    .detail { font-size: 13px; }
+    .corners svg { width: 86px; height: 86px; }
+    #hero .corners svg,
+    #gate .corners svg { width: 76px; height: 76px; }
+    #hero .corners .tl { top: 12px; left: 12px; }
+    #hero .corners .tr { top: 12px; right: 12px; }
+    #hero .corners .bl { bottom: 12px; left: 12px; }
+    #hero .corners .br { bottom: 12px; right: 12px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .panel:not(#hero) .reveal.in { animation: none; opacity: 1; transform: none; }
+    .flap, .letter, .seal, .veil, .rail .fill, .gate, .envelope, .bismillah, .invite-cap, .open-btn { transition: none; }
+    .timeline .event { opacity: 1; transform: none; }
+  }
+
+  @media print {
+    .gate, .scroll-cue, .slider-wrap, .tap, .music { display: none !important; }
+    body.locked { overflow: auto; }
+    .panel { min-height: 0; break-inside: avoid; }
+    .veil { display: none; }
+  }
+</style>
+</head>
+<body class="locked">
+  <button class="music is-on" id="musicBtn" type="button" aria-pressed="true" aria-label="Pause Asma ul Husna"><span aria-hidden="true">♪</span><span class="music-off" aria-hidden="true"></span></button>
+  <audio id="asma" src="audio/asma-ul-husna.mp3" loop preload="auto"></audio>
+  <svg class="sprite" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="corner-bloom" viewBox="0 0 200 200">
+      <path d="M36 14 H188" fill="none" stroke="currentColor" stroke-width="1.15"/>
+      <path d="M14 36 V188" fill="none" stroke="currentColor" stroke-width="1.15"/>
+      <path d="M36 20 H128" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.7"/>
+      <path d="M20 36 V128" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.7"/>
+      <path d="M24 24 L32 18 L38 26 L30 32 Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+      <path d="M54 48 C82 30 112 40 138 26 C158 16 174 24 188 16" fill="none" stroke="currentColor" stroke-width="1.25"/>
+      <path d="M48 54 C30 82 40 112 26 138 C16 158 24 174 16 188" fill="none" stroke="currentColor" stroke-width="1.25"/>
+      <path d="M92 36 C104 22 122 28 114 42 C106 48 88 46 92 36 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.9"/>
+      <path d="M96 38 C106 30 112 36 104 42" fill="none" stroke="currentColor" stroke-width="0.6"/>
+      <path d="M132 30 C142 18 158 24 150 36 C142 40 126 38 132 30 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.9"/>
+      <path d="M36 92 C22 104 28 122 42 114 C48 106 46 88 36 92 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.9"/>
+      <path d="M38 96 C30 106 36 112 42 104" fill="none" stroke="currentColor" stroke-width="0.6"/>
+      <path d="M30 132 C18 142 24 158 36 150 C40 142 38 126 30 132 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.9"/>
+      <g transform="translate(50 50)" fill="currentColor" stroke="currentColor" stroke-width="0.9">
+        <ellipse cx="0" cy="-13" rx="3.5" ry="7.4" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-13" rx="3.5" ry="7.4" transform="rotate(45)" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-13" rx="3.5" ry="7.4" transform="rotate(90)" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-13" rx="3.5" ry="7.4" transform="rotate(135)" fill-opacity="0.34"/>
+        <circle r="3.6" fill="none"/>
+        <circle r="1.5" fill-opacity="1" stroke="none"/>
+      </g>
+      <g transform="translate(168 24) scale(0.62)" fill="currentColor" stroke="currentColor" stroke-width="0.9">
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" fill-opacity="0.3"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(60)" fill-opacity="0.3"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(120)" fill-opacity="0.3"/>
+        <circle r="1.5" stroke="none"/>
+      </g>
+      <g transform="translate(24 168) scale(0.62)" fill="currentColor" stroke="currentColor" stroke-width="0.9">
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" fill-opacity="0.3"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(60)" fill-opacity="0.3"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(120)" fill-opacity="0.3"/>
+        <circle r="1.5" stroke="none"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="64" cy="14" r="1"/>
+        <circle cx="76" cy="14" r="1"/>
+        <circle cx="88" cy="14" r="1"/>
+        <circle cx="14" cy="64" r="1"/>
+        <circle cx="14" cy="76" r="1"/>
+        <circle cx="14" cy="88" r="1"/>
+      </g>
+    </symbol>
+  </svg>
+  <div class="gate" id="gate">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <p class="bismillah" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <div class="env-scene">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open invitation">
+        <svg class="env-back" viewBox="0 0 528 396" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envPaper" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fbf7f0"/>
+              <stop offset="1" stop-color="#efe4d2"/>
+            </linearGradient>
+          </defs>
+          <rect width="528" height="396" fill="url(#envPaper)" stroke="rgba(168,132,74,.45)" stroke-width="1.5"/>
+        </svg>
+        <div class="letter">
+          <p class="who">Hassan <span>&amp;</span> Mahnoor</p>
+          <p class="what">Shalima</p>
+        </div>
+        <svg class="env-pocket" viewBox="0 0 528 396" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envLeft" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f3eadc"/>
+              <stop offset="1" stop-color="#fbf7f0"/>
+            </linearGradient>
+            <linearGradient id="envRight" x1="1" y1="0" x2="0" y2="0">
+              <stop offset="0" stop-color="#f3eadc"/>
+              <stop offset="1" stop-color="#fbf7f0"/>
+            </linearGradient>
+            <linearGradient id="envBottom" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f7f1e6"/>
+              <stop offset="1" stop-color="#e7d7be"/>
+            </linearGradient>
+          </defs>
+          <g stroke="rgba(138,105,48,.28)" stroke-width="1" stroke-linejoin="round">
+            <polygon points="0,0 264,238 0,396" fill="url(#envLeft)"/>
+            <polygon points="528,0 264,238 528,396" fill="url(#envRight)"/>
+            <polygon points="0,396 264,238 528,396" fill="url(#envBottom)"/>
+          </g>
+        </svg>
+        <svg class="flap" viewBox="0 0 528 238" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fffdf8"/>
+              <stop offset="1" stop-color="#f4ead8"/>
+            </linearGradient>
+          </defs>
+          <polygon points="0,0 528,0 264,238" fill="url(#envFlap)" stroke="rgba(138,105,48,.35)" stroke-width="1" stroke-linejoin="round"/>
+        </svg>
+        <div class="seal" aria-hidden="true"><i></i><span>H&amp;M</span></div>
+      </div>
+    </div>
+    <p class="invite-cap">An invitation for you</p>
+    <button class="open-btn" id="openBtn" type="button">Open invitation</button>
+  </div>
+
+  <section class="panel navy" id="hero">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="frame" aria-hidden="true"></div>
+    <div class="inner reveal">
+      <p class="bismillah" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="kicker hero-kicker">You are invited to the</p>
+      <h1 class="event-name">Shalima</h1>
+      <p class="of">of</p>
+      <p class="names">Hassan<span class="amp">&amp;</span>Mahnoor</p>
+      <p class="hero-time">Join us from 7:00 in the evening</p>
+      <p class="hero-meta">Sunday · 27 December 2026</p>
+      <p class="hero-place">Paradise Complex · Islamabad Expressway</p>
+    </div>
+    <a class="scroll-cue" href="#verse">Scroll <span>⌄</span></a>
+  </section>
+
+  <section class="panel ivory" id="verse">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">From the Holy Qur'an</p>
+      <h2 class="arabic" dir="rtl" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</h2>
+      <p class="cite">Surah Ar-Rum · 30:21</p>
+      <p class="translation">And of His signs is that He created for you, from yourselves, mates that you may find tranquillity in them, and He placed between you affection and mercy.</p>
+      <div class="star-rule" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 1 L10.4 6.6 L16 8 L10.4 9.4 L9 15 L7.6 9.4 L2 8 L7.6 6.6 Z" fill="none" stroke="currentColor" stroke-width="0.8"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel navy" id="hosts">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">Together with their families</p>
+      <p class="hosts-line">Request the pleasure of your company at the beginning of a life shared.</p>
+      <p class="couple-inline">Hassan <span>&amp;</span> Mahnoor</p>
+      <p class="hosts-close">Join us for an evening of gratitude, gathering, and celebration.</p>
+    </div>
+  </section>
+
+  <section class="panel ivory" id="date">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">The date</p>
+      <h2 class="subhead">Held beneath the seal.</h2>
+      <div class="date-stage" id="dateStage">
+        <div class="date-face">
+          <p class="weekday">Sunday</p>
+          <p class="daynum">27</p>
+          <p class="month">December 2026</p>
+        </div>
+        <div class="veil">
+          <button class="mini-seal" id="tapSeal" type="button" aria-label="Reveal the date">H&amp;M</button>
+        </div>
+      </div>
+      <div class="slider-wrap">
+        <input class="slider" id="slider" type="range" min="0" max="100" value="0" aria-label="Slide to reveal the date">
+      </div>
+      <p class="hint" id="hint">Slide to reveal the date</p>
+      <button class="tap" id="tapReveal" type="button">Or tap the seal</button>
+    </div>
+  </section>
+
+  <section class="panel navy" id="evening">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">The evening</p>
+      <h2 class="subhead">How the night unfolds</h2>
+      <div class="timeline" id="timeline">
+        <div class="rail" aria-hidden="true"><i class="fill"></i></div>
+        <div class="event left">
+          <div class="card">
+            <p class="when">7:00 PM</p>
+            <p class="what-label">Welcome</p>
+            <p class="detail">Doors open and guests are received.</p>
+          </div>
+          <span class="node" aria-hidden="true"></span>
+        </div>
+        <p class="gap"><span>1 hour 30 min</span></p>
+        <div class="event right">
+          <div class="card">
+            <p class="when">8:30 PM</p>
+            <p class="what-label">Dinner</p>
+            <p class="detail">We gather at the table together.</p>
+          </div>
+          <span class="node" aria-hidden="true"></span>
+        </div>
+        <p class="gap"><span>1 hour 30 min</span></p>
+        <div class="event left">
+          <div class="card">
+            <p class="when">10:00 PM</p>
+            <p class="what-label">Farewell</p>
+            <p class="detail">The evening draws gently to a close.</p>
+          </div>
+          <span class="node" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel ivory" id="countdown">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">Counting the days</p>
+      <h2 class="subhead">Until we meet</h2>
+      <div class="clock" aria-label="Time remaining until the Shalima">
+        <div><b id="cd-d">--</b><span>Days</span></div>
+        <div><b id="cd-h">--</b><span>Hours</span></div>
+        <div><b id="cd-m">--</b><span>Minutes</span></div>
+        <div><b id="cd-s">--</b><span>Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel navy" id="venue">
+    <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
+    <div class="inner reveal">
+      <p class="kicker">The celebration will be held at</p>
+      <h2 class="venue-name">Paradise Complex</h2>
+      <figure class="venue-photo">
+        <img src="images/paradise-complex.jpg" alt="The hall at Paradise Complex on Islamabad Expressway">
+      </figure>
+      <p class="address">Plot No. 6, Islamabad Expressway<br>Islamabad</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Paradise+Complex,+Plot+6,+Islamabad+Expressway" target="_blank" rel="noopener noreferrer">View location</a>
+      <p class="thanks">With gratitude, we look forward to welcoming you.</p>
+    </div>
+  </section>
+  <footer>Hassan &amp; Mahnoor</footer>
+
+<script>
+  document.body.classList.add("js");
+  const openBtn = document.getElementById("openBtn");
+  const gate = document.getElementById("gate");
+  const envelope = document.getElementById("envelope");
+  const audio = document.getElementById("asma");
+  const musicBtn = document.getElementById("musicBtn");
+  let musicWanted = true;
+  audio.volume = 0.55;
+
+  function setMusic(on) {
+    musicBtn.classList.toggle("is-on", on);
+    musicBtn.setAttribute("aria-pressed", on ? "true" : "false");
+    musicBtn.setAttribute("aria-label", on ? "Pause Asma ul Husna" : "Play Asma ul Husna");
+  }
+  function startMusic() {
+    if (!musicWanted || !audio.paused) return;
+    const pending = audio.play();
+    if (pending) pending.then(() => setMusic(true)).catch(() => {});
+  }
+  function toggleMusic(event) {
+    event.stopPropagation();
+    if (!audio.paused) {
+      musicWanted = false;
+      audio.pause();
+      setMusic(false);
+      return;
+    }
+    musicWanted = true;
+    setMusic(true);
+    startMusic();
+  }
+  musicBtn.addEventListener("click", toggleMusic);
+  audio.addEventListener("play", () => setMusic(true));
+  audio.addEventListener("pause", () => {
+    if (!musicWanted) setMusic(false);
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (event.target.closest && event.target.closest("#musicBtn")) return;
+    startMusic();
+  }, true);
+
+  function toTop() {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    window.scrollTo(0, 0);
+  }
+  toTop();
+  window.addEventListener("pageshow", () => {
+    toTop();
+    startMusic();
+  });
+  window.addEventListener("load", () => {
+    toTop();
+    window.setTimeout(toTop, 0);
+  });
+  startMusic();
+
+  function openInvite() {
+    if (envelope.classList.contains("is-open")) return;
+    envelope.classList.add("is-open");
+    gate.classList.add("is-open");
+    openBtn.disabled = true;
+    envelope.setAttribute("aria-disabled", "true");
+    startMusic();
+    window.setTimeout(() => {
+      document.body.classList.remove("locked");
+    }, 1900);
+  }
+  openBtn.addEventListener("click", openInvite);
+  envelope.addEventListener("click", openInvite);
+  envelope.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    openInvite();
+  });
+
+  const stage = document.getElementById("dateStage");
+  const slider = document.getElementById("slider");
+  const hint = document.getElementById("hint");
+  const tap = document.getElementById("tapReveal");
+  const sealBtn = document.getElementById("tapSeal");
+
+  function reveal(value) {
+    const v = Math.max(0, Math.min(100, Number(value)));
+    stage.style.setProperty("--p", String(v));
+    slider.style.setProperty("--p", v + "%");
+    const done = v >= 98;
+    stage.classList.toggle("revealed", done);
+    hint.textContent = done ? "Sunday, 27 December 2026" : "Slide to reveal the date";
+    tap.hidden = done;
+    sealBtn.tabIndex = done ? -1 : 0;
+  }
+
+  slider.addEventListener("input", () => reveal(slider.value));
+  function fullReveal() {
+    slider.value = "100";
+    reveal(100);
+  }
+  tap.addEventListener("click", fullReveal);
+  sealBtn.addEventListener("click", fullReveal);
+
+  const nodes = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.28 });
+    nodes.forEach((node) => io.observe(node));
+  } else {
+    nodes.forEach((node) => node.classList.add("in"));
+  }
+
+  const timeline = document.getElementById("timeline");
+  const timelineFill = timeline.querySelector(".fill");
+  const timelineEvents = [...timeline.querySelectorAll(".event")];
+  let timelineTicking = false;
+  const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+
+  function updateTimeline() {
+    timelineTicking = false;
+    const viewHeight = window.innerHeight;
+    const bounds = timeline.getBoundingClientRect();
+    const progress = clamp((viewHeight * 0.62 - bounds.top) / bounds.height, 0, 1);
+    timelineFill.style.height = (progress * 100) + "%";
+    const lineY = bounds.top + progress * bounds.height;
+    timelineEvents.forEach((item) => {
+      const box = item.getBoundingClientRect();
+      item.classList.toggle("lit", box.top + box.height / 2 < lineY + 2);
+      if (box.top < viewHeight * 0.88) item.classList.add("in");
+    });
+  }
+
+  function requestTimeline() {
+    if (timelineTicking) return;
+    timelineTicking = true;
+    window.requestAnimationFrame(updateTimeline);
+  }
+  window.addEventListener("scroll", requestTimeline, { passive: true });
+  window.addEventListener("resize", requestTimeline);
+  updateTimeline();
+
+  const target = new Date("2026-12-27T19:00:00+05:00");
+  const pad = (n) => String(n).padStart(2, "0");
+  const el = {
+    d: document.getElementById("cd-d"),
+    h: document.getElementById("cd-h"),
+    m: document.getElementById("cd-m"),
+    s: document.getElementById("cd-s")
+  };
+
+  function tick() {
+    const diff = target.getTime() - Date.now();
+    if (diff <= 0) {
+      el.d.textContent = "0";
+      el.h.textContent = "00";
+      el.m.textContent = "00";
+      el.s.textContent = "00";
+      return;
+    }
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const minutes = Math.floor((diff % 3600000) / 60000);
+    const seconds = Math.floor((diff % 60000) / 1000);
+    el.d.textContent = String(days);
+    el.h.textContent = pad(hours);
+    el.m.textContent = pad(minutes);
+    el.s.textContent = pad(seconds);
+  }
+  tick();
+  window.setInterval(tick, 1000);
+</script>
+</body>
+</html>
