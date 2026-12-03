@@ -69,14 +69,32 @@
   .panel.navy {
     background:
       radial-gradient(ellipse at 50% 0%, rgba(228, 201, 138, 0.08), transparent 46%),
+      repeating-linear-gradient(45deg, rgba(228, 201, 138, 0.045) 0 1px, transparent 1px 34px),
+      repeating-linear-gradient(-45deg, rgba(228, 201, 138, 0.045) 0 1px, transparent 1px 34px),
       linear-gradient(180deg, #0e1c36 0%, #0a1428 100%);
     color: var(--cream);
   }
   .panel.ivory {
     background:
       radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.12), transparent 42%),
+      repeating-linear-gradient(45deg, rgba(138, 105, 48, 0.07) 0 1px, transparent 1px 34px),
+      repeating-linear-gradient(-45deg, rgba(138, 105, 48, 0.07) 0 1px, transparent 1px 34px),
       linear-gradient(180deg, #fbf7f0 0%, #f3ecdf 100%);
     color: var(--ink);
+  }
+  .panel:not(#hero)::before,
+  #gate::before {
+    content: "";
+    position: absolute;
+    inset: 16px;
+    border: 1px solid rgba(228, 201, 138, 0.38);
+    box-shadow: inset 0 0 0 6px rgba(228, 201, 138, 0.07);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .panel.ivory::before {
+    border-color: rgba(138, 105, 48, 0.38);
+    box-shadow: inset 0 0 0 6px rgba(138, 105, 48, 0.07);
   }
   .inner {
     width: min(640px, 100%);
@@ -108,6 +126,32 @@
   #hero .corners .bl { bottom: 24px; left: 24px; }
   #hero .corners .br { bottom: 24px; right: 24px; }
   #gate .corners svg { width: min(132px, 22vw); height: min(132px, 22vw); opacity: 0.8; }
+  .sides, .crest { position: absolute; pointer-events: none; z-index: 0; }
+  .sides { inset: 0; }
+  .sides svg {
+    position: absolute;
+    top: 50%;
+    width: 70px;
+    height: 220px;
+    margin-top: -110px;
+    color: var(--gold-bright);
+    opacity: 0.88;
+  }
+  .sides .sl { left: 28px; }
+  .sides .sr { right: 28px; transform: scaleX(-1); }
+  .crest {
+    left: 50%;
+    width: min(380px, 72%);
+    height: 46px;
+    color: var(--gold-bright);
+    opacity: 0.9;
+  }
+  .crest svg { width: 100%; height: 100%; display: block; }
+  .crest.top { top: 26px; transform: translateX(-50%); }
+  .crest.bottom { bottom: 26px; transform: translateX(-50%) scaleY(-1); }
+  #hero .crest.bottom { bottom: 62px; }
+  .panel.ivory .sides svg,
+  .panel.ivory .crest { color: #8a6930; }
   #hero .reveal {
     opacity: 0;
     transform: translateY(18px);
@@ -837,6 +881,10 @@
     #hero .corners .tr { top: 12px; right: 12px; }
     #hero .corners .bl { bottom: 12px; left: 12px; }
     #hero .corners .br { bottom: 12px; right: 12px; }
+    .sides { display: none; }
+    .crest { width: min(260px, 78%); height: 36px; }
+    .crest.top { top: 14px; }
+    .crest.bottom, #hero .crest.bottom { bottom: 14px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -899,6 +947,35 @@
         <circle cx="14" cy="64" r="1"/>
         <circle cx="14" cy="76" r="1"/>
         <circle cx="14" cy="88" r="1"/>
+      </g>
+    </symbol>
+    <symbol id="side-sprig" viewBox="0 0 80 240">
+      <path d="M40 12 C40 64 26 86 40 120 C54 154 40 176 40 228" fill="none" stroke="currentColor" stroke-width="1.15"/>
+      <path d="M40 48 C60 38 70 54 56 64 C46 70 34 58 40 48 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.85"/>
+      <path d="M40 92 C20 82 10 98 24 108 C34 114 46 102 40 92 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="0.85"/>
+      <path d="M40 156 C60 146 70 162 56 172 C46 178 34 166 40 156 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="0.85"/>
+      <path d="M40 196 C22 188 16 202 28 208 C36 212 44 202 40 196 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="0.8"/>
+      <g transform="translate(40 122)" fill="currentColor" stroke="currentColor" stroke-width="0.8">
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(60)" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-10" rx="2.8" ry="5.6" transform="rotate(120)" fill-opacity="0.34"/>
+        <circle r="1.7" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="crest" viewBox="0 0 360 52">
+      <path d="M8 26 H128" fill="none" stroke="currentColor" stroke-width="1.05"/>
+      <path d="M232 26 H352" fill="none" stroke="currentColor" stroke-width="1.05"/>
+      <path d="M118 26 C138 26 146 12 160 16" fill="none" stroke="currentColor" stroke-width="0.9"/>
+      <path d="M242 26 C222 26 214 12 200 16" fill="none" stroke="currentColor" stroke-width="0.9"/>
+      <path d="M128 22 C140 10 154 16 148 26 C154 36 140 42 128 30 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="0.8"/>
+      <path d="M232 22 C220 10 206 16 212 26 C206 36 220 42 232 30 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="0.8"/>
+      <g transform="translate(180 26)" fill="currentColor" stroke="currentColor" stroke-width="0.85">
+        <ellipse cx="0" cy="-11" rx="3.2" ry="6.4" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-11" rx="3.2" ry="6.4" transform="rotate(45)" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-11" rx="3.2" ry="6.4" transform="rotate(90)" fill-opacity="0.34"/>
+        <ellipse cx="0" cy="-11" rx="3.2" ry="6.4" transform="rotate(135)" fill-opacity="0.34"/>
+        <circle r="2.4" fill="none"/>
+        <circle r="1.3" stroke="none"/>
       </g>
     </symbol>
   </svg>
@@ -1087,6 +1164,13 @@
 
 <script>
   document.body.classList.add("js");
+  document.querySelectorAll(".panel, #gate").forEach((panel) => {
+    panel.insertAdjacentHTML("beforeend",
+      '<div class="sides" aria-hidden="true"><svg class="sl"><use href="#side-sprig"/></svg><svg class="sr"><use href="#side-sprig"/></svg></div>' +
+      '<div class="crest top" aria-hidden="true"><svg><use href="#crest"/></svg></div>' +
+      '<div class="crest bottom" aria-hidden="true"><svg><use href="#crest"/></svg></div>'
+    );
+  });
   const openBtn = document.getElementById("openBtn");
   const gate = document.getElementById("gate");
   const envelope = document.getElementById("envelope");
