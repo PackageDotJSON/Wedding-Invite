@@ -227,34 +227,16 @@
     left: 50%;
     top: 60%;
     z-index: 5;
-    width: 26%;
+    width: 28%;
     aspect-ratio: 1;
+    container-type: inline-size;
     transform: translate(-50%, -50%);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background:
-      radial-gradient(circle at 34% 30%, #4d6d99 0%, #1d406f 42%, #0d2242 78%);
-    border: 2px solid var(--gold-bright);
-    box-shadow:
-      0 12px 20px rgba(0,0,0,.38),
-      inset 0 1px 0 rgba(255,255,255,.28),
-      inset 0 -10px 16px rgba(0,0,0,.35);
-    color: var(--gold-bright);
     transition: transform 0.7s ease, opacity 0.6s ease;
   }
-  .seal span {
-    font-family: var(--script);
-    font-size: clamp(16px, 4.6vw, 26px);
-    line-height: 1;
-    white-space: nowrap;
-    letter-spacing: 0.01em;
-  }
-  .seal i {
-    position: absolute;
-    inset: 7px;
-    border-radius: 50%;
-    border: 1px solid rgba(228, 201, 138, 0.55);
+  .seal span,
+  .mini-seal span {
+    font-size: 24cqi;
+    padding: 0 0.12em 0.06em 0;
   }
   .envelope.is-open .seal {
     opacity: 0;
@@ -540,9 +522,9 @@
     transition: transform 0.12s linear;
   }
   .date-stage.revealed .veil { transform: translateX(105%); }
+  .seal,
   .mini-seal {
-    width: 92px;
-    height: 92px;
+    container-type: inline-size;
     border-radius: 50%;
     display: grid;
     place-items: center;
@@ -551,12 +533,14 @@
     background: radial-gradient(circle at 34% 30%, #4d6d99, #0d2242 72%);
     color: var(--gold-bright);
     font-family: var(--script);
-    font-size: 20px;
     line-height: 1;
     letter-spacing: -0.04em;
-    padding: 0 16px 2px 8px;
     white-space: nowrap;
     box-shadow: 0 10px 18px rgba(0,0,0,.3);
+  }
+  .mini-seal {
+    width: 108px;
+    height: 108px;
     cursor: pointer;
   }
   .slider-wrap { width: min(360px, 100%); margin: 22px auto 0; }
@@ -966,7 +950,7 @@
           </defs>
           <polygon points="0,0 528,0 264,238" fill="url(#envFlap)" stroke="rgba(138,105,48,.35)" stroke-width="1" stroke-linejoin="round"/>
         </svg>
-        <div class="seal" aria-hidden="true"><i></i><span>H&amp;M</span></div>
+        <div class="seal" aria-hidden="true"><span>H&amp;M</span></div>
       </div>
     </div>
     <p class="invite-cap">An invitation for you</p>
@@ -1024,7 +1008,7 @@
           <p class="month">December 2026</p>
         </div>
         <div class="veil">
-          <button class="mini-seal" id="tapSeal" type="button" aria-label="Reveal the date">H&amp;M</button>
+          <button class="mini-seal" id="tapSeal" type="button" aria-label="Reveal the date"><span>H&amp;M</span></button>
         </div>
       </div>
       <div class="slider-wrap">
