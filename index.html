@@ -1008,6 +1008,55 @@
     font-size: 20px;
     color: var(--cream);
   }
+  #venue .venue-layout {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(170px, 1fr) minmax(280px, 500px) minmax(170px, 1fr);
+    column-gap: 28px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+  #venue .venue-head,
+  #venue .venue-foot { grid-column: 2; text-align: center; }
+  #venue .venue-head { grid-row: 1; margin-bottom: 22px; }
+  #venue .venue-photo { margin-top: 0; }
+  #venue .venue-note.rsvp { grid-column: 1; grid-row: 2; }
+  #venue .venue-photo { grid-column: 2; grid-row: 2; }
+  #venue .venue-note.forward { grid-column: 3; grid-row: 2; }
+  #venue .venue-foot { grid-row: 3; }
+  #venue .sides { display: none; }
+  .venue-note { text-align: center; padding: 0 4px; }
+  .venue-note .kicker {
+    margin-bottom: 18px;
+    letter-spacing: 0.16em;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .venue-note ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .venue-note li {
+    font-family: var(--serif);
+    font-size: clamp(13px, 1.05vw, 16px);
+    line-height: 1.35;
+    color: var(--cream);
+    margin: 0 0 12px;
+    white-space: nowrap;
+  }
+  .venue-note li:last-child { margin-bottom: 0; }
+  .venue-note.rsvp .kicker { font-size: 14px; }
+  .venue-note.rsvp li { font-size: clamp(14.5px, 1.2vw, 18px); }
+  .forward-line {
+    margin: 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(18px, 1.8vw, 24px);
+    line-height: 1.4;
+    color: var(--cream);
+  }
   footer {
     padding: 8px 16px 36px;
     text-align: center;
@@ -1016,6 +1065,23 @@
     text-transform: uppercase;
     color: var(--gold-bright);
     background: #0a1428;
+  }
+
+  @media (max-width: 900px) {
+    #venue .venue-layout {
+      grid-template-columns: 1fr;
+      row-gap: 36px;
+      justify-items: center;
+    }
+    #venue .venue-head,
+    #venue .venue-photo,
+    #venue .venue-foot,
+    #venue .venue-note { grid-column: 1; grid-row: auto; }
+    #venue .venue-head { order: 1; }
+    #venue .venue-photo { order: 2; }
+    #venue .venue-foot { order: 3; }
+    #venue .venue-note { max-width: 320px; order: 4; }
+    #venue .venue-note.forward { order: 5; }
   }
 
   @media (max-width: 560px) {
@@ -1340,15 +1406,35 @@
   <section class="panel navy" id="venue">
     <div class="floor-palace" aria-hidden="true"><img src="images/palace-skyline.jpg" alt=""></div>
     <div class="corners" aria-hidden="true"><svg class="tl"><use href="#corner-bloom"/></svg><svg class="tr"><use href="#corner-bloom"/></svg><svg class="bl"><use href="#corner-bloom"/></svg><svg class="br"><use href="#corner-bloom"/></svg></div>
-    <div class="inner reveal">
-      <p class="kicker">The celebration will be held at</p>
-      <h2 class="venue-name">Paradise Complex</h2>
+    <div class="venue-layout reveal">
+      <div class="venue-head">
+        <p class="kicker">The celebration will be held at</p>
+        <h2 class="venue-name">Paradise Complex</h2>
+      </div>
+      <aside class="venue-note rsvp">
+        <p class="kicker">RSVP</p>
+        <ul>
+          <li>Mrs. Muhammad Yousuf Kiyani</li>
+          <li>Azhar Mehmood Kiyani</li>
+          <li>Col. Muhammad Irfan Kiyani</li>
+          <li>Waqar Ahmed Kiyani</li>
+          <li>Adnan Kiyani</li>
+          <li>Bilal Kiyani</li>
+          <li>Safan Ahmed</li>
+        </ul>
+      </aside>
       <figure class="venue-photo">
         <img src="images/paradise-complex.jpg" alt="The hall at Paradise Complex on Islamabad Expressway">
       </figure>
-      <p class="address">Plot No. 6, Islamabad Expressway<br>Islamabad</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Paradise+Complex,+Plot+6,+Islamabad+Expressway" target="_blank" rel="noopener noreferrer">View location</a>
-      <p class="thanks">With gratitude, we look forward to welcoming you.</p>
+      <aside class="venue-note forward">
+        <p class="kicker">Looking forward</p>
+        <p class="forward-line">All Family Members,<br>Relatives and Cousins</p>
+      </aside>
+      <div class="venue-foot">
+        <p class="address">Plot No. 6, Islamabad Expressway<br>Islamabad</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Paradise+Complex,+Plot+6,+Islamabad+Expressway" target="_blank" rel="noopener noreferrer">View location</a>
+        <p class="thanks">With gratitude, we look forward to welcoming you.</p>
+      </div>
     </div>
   </section>
   <footer>Hassan &amp; Mahnoor</footer>
