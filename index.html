@@ -592,6 +592,14 @@
   }
 
   /* ---------- Hosts ---------- */
+  .host-name {
+    margin: 0 0 12px;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(22px, 3.6vw, 32px);
+    line-height: 1.25;
+    color: var(--gold-bright);
+  }
   .hosts-line {
     margin: 0 auto;
     max-width: 28em;
@@ -1067,21 +1075,34 @@
     background: #0a1428;
   }
 
-  @media (max-width: 900px) {
+  @media (max-width: 1100px) {
     #venue .venue-layout {
-      grid-template-columns: 1fr;
-      row-gap: 36px;
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 28px;
       justify-items: center;
     }
     #venue .venue-head,
     #venue .venue-photo,
     #venue .venue-foot,
-    #venue .venue-note { grid-column: 1; grid-row: auto; }
-    #venue .venue-head { order: 1; }
+    #venue .venue-note,
+    #venue .venue-note.rsvp,
+    #venue .venue-note.forward {
+      grid-column: 1;
+      grid-row: auto;
+      width: min(100%, 420px);
+    }
+    #venue .venue-head { order: 1; margin-bottom: 0; }
     #venue .venue-photo { order: 2; }
-    #venue .venue-foot { order: 3; }
-    #venue .venue-note { max-width: 320px; order: 4; }
-    #venue .venue-note.forward { order: 5; }
+    #venue .venue-note.rsvp { order: 3; }
+    #venue .venue-note.forward { order: 4; }
+    #venue .venue-foot { order: 5; }
+    #venue .venue-note li,
+    #venue .venue-note.rsvp li,
+    #venue .venue-note .kicker {
+      white-space: normal;
+    }
+    #venue .venue-note.rsvp li { font-size: 16px; }
+    #venue .forward-line { font-size: 20px; }
   }
 
   @media (max-width: 560px) {
@@ -1311,8 +1332,8 @@
           <circle cx="30" cy="8" r="0.8" fill="currentColor"/>
         </svg>
       </div>
-      <p class="kicker">Together with their families</p>
-      <p class="hosts-line">Request the pleasure of your company at the beginning of a life shared.</p>
+      <p class="host-name">Mrs. Muhammad Yousuf Kiyani</p>
+      <p class="hosts-line">requests the pleasure of your company<br>at the Shalima of her beloved grandson</p>
       <p class="couple-inline">Hassan <span>&amp;</span> Mahnoor</p>
       <div class="hosts-rule" aria-hidden="true"><svg viewBox="0 0 360 52"><use href="#crest"/></svg></div>
       <p class="hosts-close">Join us for an evening of gratitude, gathering, and celebration.</p>
@@ -1415,12 +1436,12 @@
         <p class="kicker">RSVP</p>
         <ul>
           <li>Mrs. Muhammad Yousuf Kiyani</li>
-          <li>Azhar Mehmood Kiyani</li>
+          <li>Mr. Azhar Mehmood Kiyani</li>
           <li>Col. Muhammad Irfan Kiyani</li>
-          <li>Waqar Ahmed Kiyani</li>
-          <li>Adnan Kiyani</li>
-          <li>Bilal Kiyani</li>
-          <li>Safan Ahmed</li>
+          <li>Mr. Waqar Ahmed Kiyani</li>
+          <li>Mr. Muhammad Adnan Kiyani</li>
+          <li>Mr. Muhammad Bilal Kiyani</li>
+          <li>Mr. Safan Ahmed</li>
         </ul>
       </aside>
       <figure class="venue-photo">
